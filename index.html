@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AxelClicker</title>
+</head>
+<body>
+    <div class="main-page">
+        <div class="container">
+            <div class="div-counter">
+                <p id="counter">0 AXELOU</p>
+                <p id="objectif">0 AXELOU / 1000</p>
+            </div>
+                <button id="btn-endgame">fin du jeu</button>
+            <div class="div-btn">
+                <button id="btn-game">Click Me !</button>
+            </div>
+            <div class="div-upgrade">
+                <div class="upgrade-container">
+                    <button id="btn-upgrade">Upgrade</button>
+                    <div class="upgrade-windows">
+                        <div class="top-upgrade-windows">
+                            <h2>Upgrade</h2>
+                            <button id="close-btn-upgrade-windows">X</button>
+                        </div>
+                        <div class="upgrade-card-container">
+                            <div class="upgrade-card" id="upgrade1">
+                                <img src="assets/img/jeu/axel_bg.jpg" alt="" class="upgrade-img">
+                                <div class="upgrade-card-text">
+                                    <h3>Axel BG</h3>
+                                    <p>Ça c'est de la frappe</p>
+                                    <p class="subtext_upgrade">+1 clic, +1 revenu passif</p>
+                                </div>
+                                <button class="sub-btn-upgrade" id="btn-upgrade1">Achète pour 10 axelou</button>
+                            </div>
+                            <div class="upgrade-card" id="upgrade2">
+                                <img src="assets/img/jeu/axel_cecite.jpg" alt="" class="upgrade-img">
+                                <div class="upgrade-card-text">
+                                    <h3>Axel malvoyant</h3>
+                                    <p>Malgré -10 à chaque oeil, il reste un 10/10</p>
+                                    <p class="subtext_upgrade">+1 clic, +1 revenu passif</p>
+                                </div>
+                                <button class="sub-btn-upgrade" id="btn-upgrade2">Achète pour 20 axelou</button>
+                            </div>
+                            <div class="upgrade-card" id="upgrade3">
+                                <img src="assets/img/jeu/axel_vein.jpg" alt="" class="upgrade-img">
+                                <div class="upgrade-card-text">
+                                    <h3>Axel ???</h3>
+                                    <p>Ton soutien affiché à Dieudonné par cette quenelle n'était pas nécessaire Axel</p>
+                                    <p class="subtext_upgrade">+1 clic, +1 revenu passif</p>
+                                </div>
+                                <button class="sub-btn-upgrade" id="btn-upgrade3">Achète pour 30 axelou</button>
+                            </div>
+                            <div class="upgrade-card" id="upgrade4">
+                                <img src="assets/img/jeu/dark_axel.jpg" alt="" class="upgrade-img">
+                                <div class="upgrade-card-text">
+                                    <h3>Dark Axel</h3>
+                                    <p>Alter-ego maléfique de notre bebou préféré</p>
+                                    <p class="subtext_upgrade">+1 clic, +1 revenu passif</p>
+                                </div>
+                                <button class="sub-btn-upgrade" id="btn-upgrade4">Achète pour 50 axelou</button>
+                            </div>
+                            <div class="upgrade-card" id="upgrade5">
+                                <img src="assets/img/jeu/sleeping_axel.jpg" alt="" class="upgrade-img">
+                                <div class="upgrade-card-text">
+                                    <h3>Axel au repos</h3>
+                                    <p>Même à 1% de sa puissance, il reste le meilleur</p>
+                                    <p class="subtext_upgrade">+1 clic, +1 revenu passif</p>
+                                </div>
+                                <button class="sub-btn-upgrade" id="btn-upgrade5">Achète pour 100 axelou</button>
+                            </div>
+                            <div class="upgrade-card" id="upgrade6">
+                                <img src="assets/img/jeu/devil_axel.jpg" alt="" class="upgrade-img">
+                                <div class="upgrade-card-text">
+                                    <h3>Axel Diablotin</h3>
+                                    <p>He is a naughty boy ;)</p>
+                                    <p class="subtext_upgrade">+1 clic, +1 revenu passif</p>
+                                </div>
+                                <button class="sub-btn-upgrade" id="btn-upgrade6">Achète pour 200 axelou</button>
+                            </div>
+                            <div class="upgrade-card" id="upgrade7">
+                                <img src="assets/img/jeu/axel.jpg" alt="" class="upgrade-img">
+                                <div class="upgrade-card-text">
+                                    <h3>Axel</h3>
+                                    <p>Joyeux anniversaire Axel !</p>
+                                    <p class="subtext_upgrade">+1 clic, +1 revenu passif</p>
+                                </div>
+                                <button class="sub-btn-upgrade" id="btn-upgrade7">Achète pour 300 axelou</button>
+                            </div>
+                        </div>
+                    </div>    
+                </div>
+            </div>
+            <div class="gallery">
+                <img src="assets/img/jeu/axel_bg.jpg" alt="" class="axel-gallery" id="img1">
+                <img src="assets/img/jeu/axel_cecite.jpg" alt="" class="axel-gallery" id="img2">
+                <img src="assets/img/jeu/axel_vein.jpg" alt="" class="axel-gallery" id="img3">
+                <img src="assets/img/jeu/dark_axel.jpg" alt="" class="axel-gallery" id="img4">
+                <img src="assets/img/jeu/sleeping_axel.jpg" alt="" class="axel-gallery" id="img5">
+                <img src="assets/img/jeu/devil_axel.jpg" alt="" class="axel-gallery" id="img6">
+                <img src="assets/img/jeu/axel.jpg" alt="" class="axel-gallery" id="img7">
+            </div>
+        </div>
+    </div>
+    <div class="win-page">
+        <p>BRAVO ! Vous êtes arrivé à la fin !</p>
+    </div>
+    <script></script>
+</body>
+
+<style>
+
+    * {
+        margin: 0;
+        padding: 0;
+    }
+
+    .main-page{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        height: 100vh;
+    }
+
+    .container {
+        display: flex;
+        justify-content: center;
+    }
+
+    .div-counter {
+        position: absolute;
+        top: 5%;
+        display: flex;
+        justify-content: space-between;
+        width: 70%;
+    }
+    
+    #counter {
+        display: none;
+    }
+
+    #objectif {
+        display: none;
+    }
+
+    #btn-endgame {
+        display: none;
+        position: absolute;
+        top: 40%;
+        left: 40.3%;
+        width: 5rem;
+        height: 1.5rem;
+    }
+
+    .container>.div-btn {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .container>.div-counter {
+        display: flex;
+        justify-content: space-between;
+    }
+
+    #btn-game {
+        width: 5rem;
+        height: 5rem;
+        position: absolute;
+        border-radius: 100%;
+    }
+
+    .win-page{
+        display: none;
+    }
+
+    #btn-upgrade {
+        display: none;
+        position: absolute;
+        top: 57%;
+        left: 40.3%;
+        width: 5rem;
+        height: 1.5rem;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .sub-btn-upgrade {
+        width: 15%;
+    }
+
+    .upgrade-windows {
+        display: none;
+        flex-direction: column;
+        background-color: rgb(218, 216, 216);
+        height: 30%;
+        /* max-height: 30%; */
+        width: 100vw;
+        left: 0px;
+        bottom: 0px;
+        position: absolute;
+    }
+
+    .top-upgrade-windows {
+        display: flex;
+        padding-bottom: 3px;
+    }
+
+    .top-upgrade-windows>h2 {
+        background-color: rgb(193, 193, 193);
+        width: 100%;
+        display: flex;
+        justify-content: center;
+    }
+
+    .top-upgrade-windows>button {
+        position: absolute;
+        right: 3%;
+        top: 3%;
+        width: 3rem;
+    }
+
+    .upgrade-card-container {
+        display: flex;
+        flex-direction: column;
+        overflow-y: auto;
+        overflow-x: hidden;
+    }
+
+    .upgrade-card {
+        display: none;
+        flex-wrap: wrap;
+        width: 100vw;
+        justify-content: space-around;
+        align-items: center;
+    }
+
+    .upgrade-img {
+        border-radius: 50%;
+        height: 2.5rem;
+        width: 10%;
+    }
+
+    .axel-gallery {
+        width: 2rem;
+        position: absolute;
+    }
+
+    .upgrade-card-text {
+        width: 60%;
+        max-width: 80%;
+        padding-right: 5px;
+        padding-left: 5px;
+    }
+
+    .axel-gallery {
+        width: 5rem;
+        z-index: -1;
+        display: none;
+    }
+
+    #img1 {
+        top: 10%;
+        left: 5%;
+    }
+
+    #img2 {
+        top: 10%;
+        left: 40%;
+    }
+
+    #img3 {
+        top: 10%;
+        left: 75%;
+    }
+
+    #img4 {
+        bottom: 10%;
+        left: 5%;
+    }
+
+    #img5 {
+        bottom: 10%;
+        left: 40%;
+    }
+
+    #img6 {
+        bottom: 10%;
+        left: 75%;
+    }
+
+    #img7 {
+        top: 30%;
+        left: 11%;
+        width: 20rem;
+    }
+
+</style>
+
+<script>
+    let clickCounter = 0;
+    let multiplicator = 1;
+    const counter=document.getElementById("counter");
+    const objectif=document.getElementById("objectif");
+    const middleBtn=document.getElementById("btn-game");
+    const winPage=document.querySelector(".win-page");
+    const mainPage=document.querySelector(".main-page");
+    const upgradeBtn=document.getElementById("btn-upgrade");
+    const upgradeWindows=document.querySelector(".upgrade-windows");
+    const closeBtnUpgrade=document.getElementById("close-btn-upgrade-windows");
+    const upgrade1=document.getElementById("upgrade1");
+    const upgrade1Btn=document.getElementById("btn-upgrade1");
+    const upgrade2=document.getElementById("upgrade2");
+    const upgrade2Btn=document.getElementById("btn-upgrade2");
+    const upgrade3=document.getElementById("upgrade3");
+    const upgrade3Btn=document.getElementById("btn-upgrade3");
+    const upgrade4=document.getElementById("upgrade4");
+    const upgrade4Btn=document.getElementById("btn-upgrade4");
+    const upgrade5=document.getElementById("upgrade5");
+    const upgrade5Btn=document.getElementById("btn-upgrade5");
+    const upgrade6=document.getElementById("upgrade6");
+    const upgrade6Btn=document.getElementById("btn-upgrade6");
+    const upgrade7=document.getElementById("upgrade7");
+    const upgrade7Btn=document.getElementById("btn-upgrade7");
+    const img1=document.getElementById("img1");
+    const img2=document.getElementById("img2");
+    const img3=document.getElementById("img3");
+    const img4=document.getElementById("img4");
+    const img5=document.getElementById("img5");
+    const img6=document.getElementById("img6");
+    const img7=document.getElementById("img7");
+    const endgameBtn=document.getElementById("btn-endgame");
+    
+    function increment() {
+        clickCounter+= 1;
+        counter.textContent=clickCounter + " AXELOU";
+        objectifDisplay(clickCounter);
+        upgradeDisplay(10, upgrade2);
+        upgradeDisplay(25, upgrade3);
+        upgradeDisplay(40, upgrade4);
+        upgradeDisplay(80, upgrade5);
+        upgradeDisplay(120, upgrade6);
+        upgradeDisplay(200, upgrade7);
+    }
+
+    function upgradeDisplay(axelou, upgradeID) {
+        if (clickCounter>=axelou && !upgradeID.dataset.achete) {
+            upgradeID.style.display='flex';
+        }
+    }
+
+    function objectifDisplay(clickCounter) {
+        if (clickCounter<=1000) {
+            objectif.textContent=clickCounter + " AXELOU / 1000";
+        }else{
+            endgameBtn.style.display='flex';
+        }
+    }
+
+    middleBtn.addEventListener("click", function() {
+        counter.style.display='flex';
+        objectif.style.display='flex';
+        clickCounter += multiplicator;
+        counter.textContent=clickCounter + " AXELOU";
+        objectifDisplay(clickCounter);
+        console.log("test");
+        if(clickCounter==5 && multiplicator==1) {
+            upgradeBtn.style.display='flex';
+        }
+        upgradeDisplay(5, upgrade1);
+        upgradeDisplay(10, upgrade2);
+        upgradeDisplay(25, upgrade3);
+        upgradeDisplay(40, upgrade4);
+        upgradeDisplay(80, upgrade5);
+        upgradeDisplay(120, upgrade6);
+        upgradeDisplay(200, upgrade7);
+    })
+
+    upgradeBtn.addEventListener("click", function() {
+        upgradeWindows.style.display='flex';
+    })
+
+    closeBtnUpgrade.addEventListener("click", function() {
+        upgradeWindows.style.display='none';
+    })
+
+    upgrade1Btn.addEventListener("click", function() {
+        if (clickCounter>=10) {
+            multiplicator+=1;
+            let interval = setInterval(increment, 1000);
+            upgrade1.dataset.achete='true';
+            upgrade1.style.display='none';
+            clickCounter-=10;
+            counter.textContent=clickCounter + ' AXELOU';
+            objectif.textContent=clickCounter + " AXELOU / 1000";
+            img1.style.display='flex';
+        }
+    })
+
+    upgrade2Btn.addEventListener("click", function() {
+        if (clickCounter>=20) {
+            multiplicator+=1;
+            let interval = setInterval(increment, 1000);
+            upgrade2.dataset.achete='true';
+            upgrade2.style.display='none';
+            clickCounter-=20;
+            counter.textContent=clickCounter + ' AXELOU';
+            objectif.textContent=clickCounter + " AXELOU / 1000";
+            img2.style.display='flex';
+        }
+    })
+
+    upgrade3Btn.addEventListener("click", function() {
+        if (clickCounter>=30) {
+            multiplicator+=1;
+            let interval = setInterval(increment, 1000);
+            upgrade3.dataset.achete='true';
+            upgrade3.style.display='none';
+            clickCounter-=30;
+            counter.textContent=clickCounter + ' AXELOU';
+            objectif.textContent=clickCounter + " AXELOU / 1000";
+            img3.style.display='flex';
+        }
+    })
+
+    upgrade4Btn.addEventListener("click", function() {
+        if (clickCounter>=50) {
+            multiplicator+=1;
+            let interval = setInterval(increment, 1000);
+            upgrade4.dataset.achete='true';
+            upgrade4.style.display='none';
+            clickCounter-=50;
+            counter.textContent=clickCounter + ' AXELOU';
+            objectif.textContent=clickCounter + " AXELOU / 1000";
+            img4.style.display='flex';
+        }
+    })
+
+    upgrade5Btn.addEventListener("click", function() {
+        if (clickCounter>=100) {
+            multiplicator+=1;
+            let interval = setInterval(increment, 1000);
+            upgrade5.dataset.achete='true';
+            upgrade5.style.display='none';
+            clickCounter-=100;
+            counter.textContent=clickCounter + ' AXELOU';
+            objectif.textContent=clickCounter + " AXELOU / 1000";
+            img5.style.display='flex';
+        }
+    })
+
+    upgrade6Btn.addEventListener("click", function() {
+        if (clickCounter>=200) {
+            multiplicator+=1;
+            let interval = setInterval(increment, 1000);
+            upgrade6.dataset.achete='true';
+            upgrade6.style.display='none';
+            clickCounter-=200;
+            counter.textContent=clickCounter + ' AXELOU';
+            objectif.textContent=clickCounter + " AXELOU / 1000";
+            img6.style.display='flex';
+        }
+    })
+
+    upgrade7Btn.addEventListener("click", function() {
+        if (clickCounter>=300) {
+            multiplicator+=1;
+            let interval = setInterval(increment, 1000);
+            upgrade7.dataset.achete='true';
+            upgrade7.style.display='none';
+            clickCounter-=300;
+            counter.textContent=clickCounter + ' AXELOU';
+            objectif.textContent=clickCounter + " AXELOU / 1000";
+            img7.style.display='flex';
+        }
+    })
+
+    endgameBtn.addEventListener("click", function() {
+        mainPage.style.display='none';
+        winPage.style.display='flex';
+    })
+
+    
+</script>
+</html>
